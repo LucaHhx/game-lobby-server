@@ -1,0 +1,25 @@
+server:
+  port: 8080
+  mode: debug  # debug / release
+
+database:
+  driver: sqlite
+  dsn: ./data/game-lobby.db
+
+jwt:
+  secret: game-lobby-v1-jwt-secret-change-me
+  access_expire: 24h
+  refresh_expire: 168h  # 7 days
+
+mock:
+  enabled: true
+  otp_any_pass: true
+
+coin:
+  register_bonus: 50000
+  checkin_reward: 100000
+
+cors:
+  allowed_origins:
+    - http://localhost:3000
+    - http://localhost:5173
